@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search People</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="flex flex-col gap-10 items-center">
+      
+      <div class="search-bar">
+          <input
+            type="text"
+            placeholder="Search People..."
+            id="searchInput"
+            class="inp px-5 py-5 rounded outline-none bg-[#111] text-[#888]"
+          />
+
+          <button id="themeBtn" class="theme-btn">☀</button>
+      </div>  
+      
+      <div class="cards-wrapper">
+
+        <button id="leftBtn" class="nav-btn" aria-label="Previous cards">
+          &#10094;
+        </button>
+
+        <div class="cards">
+          <img
+            src="https://i.pinimg.com/736x/a7/ac/7c/a7ac7cfa667916a79e4062fce633d364.jpg"
+            alt=""
+            class="bg-img"
+          />
+
+          <div class="blurred-layer"></div>
+
+          <div class="content">
+            <h3 class="name">User</h3>
+            <p class="profession"><bold>Developer</bold></p>
+            <p class="location">Delhi, India</p>
+            <p class="about">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Corrupti.
+            </p>
+          </div>
+        </div>
+
+        <button id="rightBtn" class="nav-btn" aria-label="Next cards">
+          &#10095;
+        </button>
+      </div>
+
+      <!-- No Results Message -->
+      <p id="noResults" style="display: none">No people found!</p>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
